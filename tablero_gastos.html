@@ -254,8 +254,6 @@
       <label>Detalle<select id="banco-estado" onchange="render()"><option value="">Todos los movimientos</option><option value="mensual">Pagos mensuales</option><option value="revisar">Pagos mensuales por revisar</option></select></label>
       <label>Buscar<input id="banco-buscar" type="search" placeholder="Concepto, beneficiario o documento" oninput="render()"/></label>
     </div>
-    <p class="banco-nota">Los pagos mensuales están marcados en amarillo. Pulsa “Ver desglose” para consultar las partidas y la foto de respaldo.</p>
-    <p class="banco-nota" id="banco-cuenta" aria-live="polite"></p>
     <div class="table-wrap banco-tabla"><table><thead><tr><th>Fecha</th><th>Tipo</th><th>Detalle / transacción</th><th>Importe</th><th>Saldo contable</th><th>Desglose del pago</th></tr></thead><tbody id="banco-filas"></tbody></table></div>
   </div>
   <dialog id="banco-dialog" aria-labelledby="banco-dialog-titulo">
