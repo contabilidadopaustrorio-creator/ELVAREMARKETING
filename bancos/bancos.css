@@ -1,0 +1,40 @@
+#tabs-bar{overflow-x:auto}
+.banco-intro{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.banco-intro h2{font-size:22px;color:var(--navy)}
+.banco-intro p,.banco-nota{color:#536b75;font-size:13px;line-height:1.6}
+.banco-herramientas{display:flex;gap:14px;align-items:end;flex-wrap:wrap;margin:18px 0}
+.banco-herramientas label{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:600;color:var(--navy)}
+.banco-herramientas input,.banco-herramientas select{font:inherit;padding:10px 12px;border:1px solid var(--gray2);border-radius:8px;background:white;color:var(--text)}
+.banco-herramientas input{width:min(380px,80vw)}
+.banco-tabla{max-height:75vh;margin-top:12px}
+.banco-tabla>table{min-width:980px}
+.banco-tabla th,.banco-tabla td{text-align:left;vertical-align:top}
+.banco-tabla>table>tbody>tr>td:first-child{white-space:nowrap}
+.banco-tabla th:nth-child(4),.banco-tabla th:nth-child(5),.banco-tabla td.banco-importe{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.banco-tabla small{display:block;font-size:11px;color:#637984;margin-top:5px;max-width:260px}
+.banco-tabla tr.banco-mensual{background:#fffbef}
+.banco-tabla tr.banco-mensual>td:first-child{border-left:3px solid var(--amber)}
+.banco-pill{display:inline-block;border-radius:5px;padding:4px 7px;font-size:11px;font-weight:700;white-space:nowrap;background:#f0f4f6}
+.banco-ok{color:#13704b;background:#eaf8f0}.banco-alerta{color:#885400;background:#fff0cf}.banco-pago{color:#a33131;background:#fceeee}
+.banco-ver{cursor:pointer;color:var(--teal);white-space:nowrap;font-weight:600;padding:7px;border:1px solid #b4d7df;background:white;border-radius:6px}
+.banco-ver:hover{background:var(--sky)}
+#banco-dialog{margin:auto;width:min(1100px,calc(100% - 30px));max-height:90vh;padding:24px;border:0;border-radius:14px;box-shadow:0 18px 80px #0b3c4944;color:var(--text)}
+#banco-dialog::backdrop{background:#092a35aa}
+.banco-dialog-cab{display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid var(--gray2);padding-bottom:16px}
+.banco-dialog-cab h2{font-size:20px;color:var(--navy)}
+.banco-dialog-cab p{font-size:12px;color:#637984;margin-top:5px}
+.banco-dialog-cab button{padding:9px 13px;border:1px solid var(--gray2);border-radius:7px;background:white;color:var(--navy);cursor:pointer}
+#banco-dialog .banco-desglose,#banco-dialog .banco-scroll{width:100%;min-width:0;max-width:none}
+#banco-dialog .banco-partidas td,#banco-dialog .banco-partidas th{text-align:left;padding:12px;vertical-align:top}
+#banco-dialog .banco-partidas td.banco-importe{text-align:right;white-space:nowrap}
+#banco-dialog small{display:block;font-size:11px;color:#637984;margin-top:5px}
+.banco-desglose{min-width:360px;max-width:720px;padding:18px 0 4px}
+.banco-det-cab{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;align-items:center;margin-bottom:12px}
+.banco-det-cab a{color:var(--teal)}
+.banco-conciliacion{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.banco-conciliacion span{background:var(--gray1);border:1px solid var(--gray2);border-radius:6px;padding:9px;font-size:11px}
+.banco-conciliacion b{display:block;margin-top:5px;font-size:14px}
+.banco-scroll{overflow-x:auto;max-width:700px;margin-top:12px}
+.banco-partidas{min-width:850px}.banco-partidas thead th{position:static;background:var(--teal);font-size:11px}
+.banco-partidas td{font-size:12px;background:white}.banco-vacio{text-align:center!important;padding:35px!important}
+@media(max-width:700px){.banco-intro h2{font-size:19px}.banco-desglose{min-width:300px}.banco-tabla{max-height:none}.banco-scroll{max-width:75vw}}
