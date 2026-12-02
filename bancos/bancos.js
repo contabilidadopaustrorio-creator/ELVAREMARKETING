@@ -18,7 +18,7 @@ function bancoDiferencia(r){return r.valor-bancoPartidas(r).reduce((s,d)=>s+banc
 function bancoEstado(r){const p=bancoPartidas(r);return !p.length?'Sin desglose':bancoDiferencia(r)===0?'Cuadra':'Por revisar';}
 function bancoMoneda(c){ return fmt$(c/100); }
 function bancoFuente(path){
-  return /^bancos\/respaldos\/[\w.-]+\.jpe?g$/.test(path)?`<a href="${bancoTexto(path)}" target="_blank" rel="noopener">Ver respaldo ↗</a>`:'';
+  return /^bancos\/respaldos\/[\w.-]+\.(?:jpe?g|png)$/.test(path)?`<a href="${bancoTexto(path)}" target="_blank" rel="noopener">Ver respaldo ↗</a>`:'';
 }
 function bancoDesglose(r){
   const partidas=bancoPartidas(r),total=partidas.reduce((s,d)=>s+bancoCentavos(d.VALOR),0),diff=r.valor-total;
